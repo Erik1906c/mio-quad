@@ -26,10 +26,10 @@
       <a href="#ayuda">Ayuda</a>
       <a
         class="nav-download"
-        href="downloads/EMG_Rehab_Arcade_v17.zip"
+        href="downloads/MioQuad_v18_FINAL_LIMPIO.zip"
         download
       >
-        Descargar v17 ↓
+        Descargar v18 ↓
       </a>
     </nav>
   </header>
@@ -48,10 +48,10 @@
       <div class="buttons">
         <a
           class="primary"
-          href="downloads/EMG_Rehab_Arcade_v17.zip"
+          href="downloads/MioQuad_v18_FINAL_LIMPIO.zip"
           download
         >
-          Descargar juego v17 <span>↓</span>
+          Descargar juego v18 <span>↓</span>
         </a>
 
         <a class="secondary" href="#instalacion">
@@ -59,7 +59,7 @@
         </a>
       </div>
 
-      <div class="meta">WINDOWS · ZIP · VERSIÓN 17</div>
+      <div class="meta">WINDOWS · ZIP · VERSIÓN 18</div>
     </section>
 
     <section class="intro">
@@ -114,16 +114,16 @@
         <span class="eyebrow">TU RECORRIDO</span>
 
         <a href="#paso-1">01–06 · Instalar</a>
-        <a href="#paso-7">07–10 · Preparar y conectar</a>
-        <a href="#paso-11">11–14 · Jugar</a>
-        <a href="#paso-15">15–16 · Guardar y cerrar</a>
+        <a href="#paso-7">07–11 · Preparar y conectar</a>
+        <a href="#paso-12">12–15 · Jugar</a>
+        <a href="#paso-16">16–17 · Guardar y cerrar</a>
 
         <div class="progress">
-          <span id="count">0 de 16 pasos</span>
+          <span id="count">0 de 17 pasos</span>
 
           <progress
             id="progress"
-            max="16"
+            max="17"
             value="0"
           ></progress>
 
@@ -150,7 +150,7 @@
 
             <p>
               Desde tu computadora Windows, pulsa
-              <b>Descargar juego v17</b>. Guarda el ZIP en Descargas.
+              <b>Descargar juego v18</b>. Guarda el ZIP en Descargas.
               Si abriste el manual desde el teléfono, comparte el enlace
               con tu computadora: el instalador de esta guía se ejecuta
               en Windows.
@@ -171,7 +171,7 @@
             <h3>Extrae el archivo ZIP</h3>
 
             <p>
-              Haz clic derecho sobre <b>EMG_Rehab_Arcade_v17.zip</b>
+              Haz clic derecho sobre <b>MioQuad_v18_FINAL_LIMPIO.zip</b>
               y selecciona <b>Extraer todo… / Extract All…</b>.
               Elige una carpeta y termina la extracción.
             </p>
@@ -203,7 +203,7 @@
 
             <p>
               En la carpeta extraída, abre
-              <b>emg-rehab-esp32-final</b>. Conserva juntos todos
+              <b>MioQuad_v18_FINAL_LIMPIO</b>. Conserva juntos todos
               sus archivos y subcarpetas.
             </p>
 
@@ -214,7 +214,7 @@
                 alt="Carpeta emg-rehab-esp32-final"
               >
               <figcaption>
-                Carpeta emg-rehab-esp32-final
+                Vista de la carpeta en una versión anterior.
               </figcaption>
             </figure>
 
@@ -351,13 +351,9 @@
               para el equipo.
             </p>
             <figure>
-              <img
-                loading="lazy"
-                src="assets/colocacion-electrodos.png"
-                alt="Colocación de los electrodos"
-            <figure>
+              <a href="assets/colocacion-electrodos.png" target="_blank" rel="noopener">
+                <img loading="lazy" src="assets/colocacion-electrodos.png" alt="Colocación de los electrodos">
               </a>
-                >
               
 
               <figcaption>
@@ -380,11 +376,35 @@
           <div class="number">08</div>
 
           <div>
+            <h3>Enciende Mio-Quad</h3>
+            <p>
+              Una vez colocados los electrodos, mueve los dos interruptores
+              del dispositivo de <b>0</b> (apagado) a <b>1</b> (encendido).
+              Comprueba que ambos estén en <b>1</b> antes de conectar el Wi-Fi.
+            </p>
+            <figure>
+              <a href="assets/encendido.jpg" target="_blank" rel="noopener">
+                <img loading="lazy" src="assets/encendido.jpg"
+                  alt="Dos interruptores con el lado I presionado en ambos.">
+              </a>
+              <figcaption>Imagen de referencia. Presiona el lado I (1) en los dos interruptores.</figcaption>
+            </figure>
+            <label class="done">
+              <input type="checkbox" data-step="encendido">
+              Paso completado
+            </label>
+          </div>
+        </article>
+
+        <!-- PASO 09 -->
+        <article class="step" id="paso-9">
+          <div class="number">09</div>
+
+          <div>
             <h3>Conecta la computadora a Mio-quad</h3>
 
             <p>
-              Con el equipo preparado por el responsable del proyecto,
-              enciéndelo y conecta el Wi-Fi de la computadora a
+              Con Mio-Quad encendido, conecta el Wi-Fi de la computadora a
               <b>EMG-Rehab</b>. Clave configurada:
               <code>12345678</code>. Esta red puede indicar
               “Sin Internet”: es la conexión local con el dispositivo.
@@ -392,13 +412,9 @@
               cambiar de red.
             </p>
           <figure>
-              <img
-                loading="lazy"
-                src="assets/WhatsApp%20Image%202026-11-04%20at%206.28.55%20PM.jpeg"
-                alt="Conexión wifi"
-            <figure>
+              <a href="assets/WhatsApp%20Image%202026-11-05%20at%207.32.04%20AM.jpeg" target="_blank" rel="noopener">
+                <img loading="lazy" src="assets/WhatsApp%20Image%202026-11-05%20at%207.32.04%20AM.jpeg" alt="Conexión wifi">
               </a>
-                >
           
 
               <figcaption>
@@ -414,9 +430,9 @@
           </div>
         </article>
 
-        <!-- PASO 09 -->
-        <article class="step" id="paso-9">
-          <div class="number">09</div>
+        <!-- PASO 10 -->
+        <article class="step" id="paso-10">
+          <div class="number">10</div>
 
           <div>
             <h3>Pulsa CONECTAR MIO-QUAD</h3>
@@ -444,9 +460,9 @@
           </div>
         </article>
 
-        <!-- PASO 10 -->
-        <article class="step" id="paso-10">
-          <div class="number">10</div>
+        <!-- PASO 11 -->
+        <article class="step" id="paso-11">
+          <div class="number">11</div>
 
           <div>
             <h3>Comprueba que llegan datos</h3>
@@ -477,9 +493,9 @@
           </div>
         </article>
 
-        <!-- PASO 11 -->
-        <article class="step" id="paso-11">
-          <div class="number">11</div>
+        <!-- PASO 12 -->
+        <article class="step" id="paso-12">
+          <div class="number">12</div>
 
           <div>
             <h3>Prepara la sesión</h3>
@@ -519,9 +535,9 @@
           </div>
         </article>
 
-        <!-- PASO 12 -->
-        <article class="step" id="paso-12">
-          <div class="number">12</div>
+        <!-- PASO 13 -->
+        <article class="step" id="paso-13">
+          <div class="number">13</div>
 
           <div>
             <h3>Completa la calibración</h3>
@@ -561,9 +577,9 @@
           </div>
         </article>
 
-        <!-- PASO 13 -->
-        <article class="step" id="paso-13">
-          <div class="number">13</div>
+        <!-- PASO 14 -->
+        <article class="step" id="paso-14">
+          <div class="number">14</div>
 
           <div>
             <h3>Ajusta el zoom y activa pantalla completa</h3>
@@ -605,18 +621,18 @@
           </div>
         </article>
 
-        <!-- PASO 14 -->
-        <article class="step" id="paso-14">
-          <div class="number">14</div>
+        <!-- PASO 15 -->
+        <article class="step" id="paso-15">
+          <div class="number">15</div>
 
           <div>
             <h3>Juega y completa las repeticiones</h3>
 
             <p>
-              Supera el <b>50 %</b> para atacar.
+              Supera el <b>40 %</b> para atacar.
               El primer golpe aparece al detectar la contracción
               y los siguientes salen cada <b>1 segundo</b>
-              mientras mantengas ese nivel. Baja del <b>40 %</b>
+              mientras mantengas ese nivel. Baja del <b>30 %</b>
               y mantente relajado para cerrar la repetición.
               El dragón tiene tres fases; después queda tendido
               y sigue recibiendo golpes hasta completar el objetivo.
@@ -649,9 +665,9 @@
           </div>
         </article>
 
-        <!-- PASO 15 -->
-        <article class="step" id="paso-15">
-          <div class="number">15</div>
+        <!-- PASO 16 -->
+        <article class="step" id="paso-16">
+          <div class="number">16</div>
 
           <div>
             <h3>Revisa y guarda los resultados</h3>
@@ -713,9 +729,9 @@
           </div>
         </article>
 
-        <!-- PASO 16 -->
-        <article class="step" id="paso-16">
-          <div class="number">16</div>
+        <!-- PASO 17 -->
+        <article class="step" id="paso-17">
+          <div class="number">17</div>
 
           <div>
             <h3>Cierra el juego</h3>
@@ -822,10 +838,10 @@
     <footer>
       <a class="brand" href="#">MIO—QUAD</a>
 
-      <p>Manual de uso · Juego v17</p>
+      <p>Manual de uso · Juego v18</p>
 
       <a
-        href="downloads/EMG_Rehab_Arcade_v17.zip"
+        href="downloads/MioQuad_v18_FINAL_LIMPIO.zip"
         download
       >
         Descargar el juego ↓
